@@ -12,7 +12,7 @@ El uso del programa es muy sencillo e intuitivo, al comenzar nos encontraremos u
 
 
 
-En el proyecto se ha implementado un único fichero con el nombre de: "generación mensual 2022 puntos simplificado". Este fichero esta guardado en un formato excel, en el cuál se encuentran los datos organizados por filas y estas filas a su vez están encabezadas por el tipo de energía que representa.
+En el proyecto se han implementado tres ficheros con los nombres de: "generación mensual 2022 puntos simplificado", "generacion_por_tecnologias_21_22_puntos_simplificado_solo_energias_2021", y "generacion_por_tecnologias_21_22_puntos_simplificado_solo_energias_2022". En estos dos últimos están únicamente los datos de cada tipo de energía de cada año. Estos fichero están guardados en un formato excel, (usando como separador la coma) en el cuál se encuentran los datos organizados por filas y estas filas a su vez están encabezadas por el tipo de energía que representa.
 
 Por otra parte en el proyecto se ha desarrollado la creación de dos ficheros, unos de ellos a partir del fichero principal ya anteriormente mencionado y otro creado desde cero a partir de los datos del usuario.
 
