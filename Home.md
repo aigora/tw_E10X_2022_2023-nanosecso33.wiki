@@ -1,6 +1,6 @@
 Welcome to the tw_E10X_2022_2023-nanosecso33 wiki!
 
-El trabajo del gruponanosecso33 está creado por los integrantes: Juan Oneto, Jorge Miranda, Hugo Hernández y Juan Hidalgo.
+El trabajo del grupo nanosecso33 está creado por los integrantes: Juan Oneto, Jorge Miranda, Hugo Hernández y Juan Hidalgo.
 
 Este proyecto está creado con la finalidad de darle una accesibilidad al usuario, para poder mirar los datos de la red eléctrica.
 
@@ -8,7 +8,7 @@ En el proyecto aparece un primer menú con el cuál se accede al fichero con los
 
 En el proyecto se han implementado tanto el uso de ficheros, como cadenas de caracteres, la creación de ficheros, funciones y estructuras.
 
-El uso del programa es muy sencillo he intuitivo, al comenzar nos encontraremos un primer menú en el que nos dará la opción de escoger si queremos avanzar al fichero con los datos o si por el contrario queremos cerrar el programa, tras esto nos encontraremos un segundo menú en el cuál nos dará 4 opciones: En la primera opción el programa calculara una media de la generación de energía y te la mostrará en pantalla; la segunda opción cuenta directamente con los datos de generación de la electricidad en función el año y el mes escogido; en la tercera opción nos dará la posibilidad de escoger si queremos que la energía que escojamos sea renovable o no renovable y en la ultima opción el usuario introducirá sus datos y se le hará un calculo medio del consumo y lo almacenará en un fichero.
+El uso del programa es muy sencillo e intuitivo, al comenzar nos encontraremos un primer menú en el que nos dará la opción de escoger si queremos avanzar al fichero con los datos o si por el contrario queremos cerrar el programa, tras esto nos encontraremos un segundo menú en el cuál nos dará 4 opciones: En la primera opción el programa calculara una media de la generación de energía y te la mostrará en pantalla; la segunda opción cuenta directamente con los datos de generación de la electricidad en función el año y el mes escogido; en la tercera opción nos dará la posibilidad de escoger si queremos que la energía que escojamos sea renovable o no renovable y en la ultima opción el usuario introducirá sus datos y se le hará un calculo medio del consumo y lo almacenará en un fichero.
 
 
 
